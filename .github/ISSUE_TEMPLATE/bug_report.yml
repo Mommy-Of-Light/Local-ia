@@ -9,14 +9,46 @@ body:
         Thank you for reporting a problem!
         Please provide as much information as possible.
 
-  - type: input
-    id: version
+  - type: dropdown
+    id: major_version
     attributes:
-      label: Affected Release
-      description: Which Local-ia release are you using?
-      placeholder: "e.g. v1.0.0"
+      label: Major Release
+      description: Select the major release generation.
+      options:
+        - v1.x
     validations:
       required: true
+
+  - type: dropdown
+    id: minor_version
+    attributes:
+      label: Minor Release
+      description: Select the minor release version.
+      options:
+        - v1.0
+        - v1.1
+        - v1.2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: patch_version
+    attributes:
+      label: Patch Release
+      description: Select the exact release version.
+      options:
+        - v1.0.0
+        - v1.0.1
+        - v1.1.0
+        - v1.1.1
+        - v1.2.0
+        - v1.2.1
+        - v1.2.2
+        - v1.2.3
+        - v1.2.4
+    validations:
+      required: true
+
 
   - type: dropdown
     id: category
