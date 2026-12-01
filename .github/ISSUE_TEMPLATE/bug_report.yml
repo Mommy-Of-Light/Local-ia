@@ -1,0 +1,70 @@
+name: Bug Report
+description: Report a problem with a Local-ia release or its distribution.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem!
+        Please provide as much information as possible.
+
+  - type: input
+    id: version
+    attributes:
+      label: Affected Release
+      description: Which Local-ia release are you using?
+      placeholder: "e.g. v1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Problem Category
+      options:
+        - Download problem
+        - Installation problem
+        - Broken release asset
+        - Incorrect release information
+        - Missing release file
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Problem
+      description: Explain what happened and what you expected.
+      placeholder: Describe the issue...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how the problem can be reproduced.
+      placeholder: |
+        1. Download the release...
+        2. Open the file...
+        3. Encounter the problem...
+    validations:
+      required: false
+
+  - type: input
+    id: system
+    attributes:
+      label: Operating System
+      placeholder: "e.g. Windows 11, Ubuntu 24.04"
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add screenshots, error messages, or relevant links.
+    validations:
+      required: false
