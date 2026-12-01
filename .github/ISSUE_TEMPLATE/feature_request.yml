@@ -1,0 +1,44 @@
+name: Feature Request
+description: Suggest an improvement to Local-ia or its release repository.
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement!
+        Please describe your idea clearly.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your suggestion related to a problem?
+      description: Explain the problem or limitation you would like to address.
+      placeholder: Describe the problem...
+    validations:
+      required: false
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe Your Suggestion
+      description: Explain what you would like to see improved or added.
+      placeholder: Describe your idea...
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Why Would This Be Useful?
+      description: Explain how this improvement would benefit users.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Include examples, screenshots, or relevant links.
+    validations:
+      required: false
