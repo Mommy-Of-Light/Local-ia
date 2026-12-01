@@ -85,13 +85,17 @@ body:
     validations:
       required: false
 
-  - type: input
+  - type: dropdown
     id: system
     attributes:
       label: Operating System
-      placeholder: "e.g. Windows 11, Ubuntu 24.04"
+      description: Local-ia currently supports Windows only. Reports involving other operating systems are welcome, but compatibility or troubleshooting assistance for them is not guaranteed.
+      options:
+        - Windows 11
+        - Windows 10
+        - Other (unsupported)
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: additional
